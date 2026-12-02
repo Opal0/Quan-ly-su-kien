@@ -18,6 +18,25 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(76, 142, 183, 0.08),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(76, 142, 183, 0.10),
+        ),
+        linear-gradient(
+            135deg,
+            #dcecf6 0%,
+            #eaf3f9 50%,
+            #dcebf5 100%
+        );
+
+    background-attachment: fixed;
 }
 
 /* BODY / NỘI DUNG CHÍNH */

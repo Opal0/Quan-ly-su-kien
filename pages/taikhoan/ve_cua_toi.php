@@ -98,7 +98,7 @@ require __DIR__ . '/../../components/header.php';
 }
 
 .ticket-heading h1 {
-    color: #ffffff !important;
+    color: #000000 !important;
     font-family: "Segoe UI", Tahoma, Arial, sans-serif !important;
     font-size: 42px;
     font-weight: 800;
@@ -107,7 +107,7 @@ require __DIR__ . '/../../components/header.php';
 }
 
 .ticket-heading p {
-    color: #c2d9eb !important;
+    color: #274d69 !important;
     font-family: "Segoe UI", Tahoma, Arial, sans-serif !important;
     font-size: 17px;
     margin: 0;
