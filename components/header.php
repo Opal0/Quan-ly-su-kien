@@ -11,7 +11,6 @@ $B = BASE_URL;
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($pageTitle ?? 'Music4Life') ?></title>
     <link rel="stylesheet" href="<?= $B ?>/assets/css/style.css">
-    <script src="<?= $B ?>/assets/js/main.js" defer></script>
 </head>
 <body>
 <header class="site-header">
