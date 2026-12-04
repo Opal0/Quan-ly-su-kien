@@ -57,7 +57,7 @@ img { max-width: 100%; height: auto; }
     margin-bottom: 20px;
     font-size: clamp(20px, 4vw, 24px);   /* co giãn theo màn hình */
     font-weight: bold;
-    color: #fff;
+    color: black;
 }
 
 /* ===== Trang dang ky, dang nhap ===== */
